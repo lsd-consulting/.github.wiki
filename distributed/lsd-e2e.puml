@@ -3,7 +3,7 @@
 '!theme lsd-light from https://cdn.jsdelivr.net/gh/lsd-consulting/lsd-core@3/src/main/resources/static/
 !pragma layout smetana
 
-'skinparam backgroundColor transparent
+skinparam backgroundColor white
 
 hide unlinked
 
