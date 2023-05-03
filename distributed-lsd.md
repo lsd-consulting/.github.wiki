@@ -7,8 +7,8 @@ The one we have most experience with can be found below.
 ![lsd-e2e](http://www.plantuml.com/plantuml/proxy?cache=no&src=https://raw.githubusercontent.com/wiki/lsd-consulting/.github/distributed/lsd-e2e.puml)
 
 If you just want to visualise the communication within the system during end-to-end testing, this could be the solution.
-Adding the distributed interceptors to the services as wel as the tests, configuring them to connect directly to the database
-and, optionally setting up one of the LSD plugins (lsd-cucumber or lsd-junit) in the tests, 
+Adding the distributed interceptors to the services as well as the tests, configuring them to connect directly to the database
+and, optionally setting up one of the LSD plugins (lsd-cucumber or lsd-junit) in the tests (alternatively, manually complete the scenarios and reports in each test), 
 is all it takes to generate sequence and component diagrams out of all captured interactions.
 
 ## Visualising system communication #1
